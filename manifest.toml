@@ -7,7 +7,7 @@ name = "Gitea Mirror"
 description.en = "Auto-syncs GitHub repos to your self-hosted Gitea/Forgejo, with a sleek Web UI"
 description.fr = "Synchronise automatiquement les dépôts GitHub vers votre instance Gitea/Forgejo auto-hébergée, le tout via une interface web élégante."
 
-version = "3.96.1~ynh1"
+version = "3.99.2~ynh1"
 
 maintainers = ["DeMiro5001"]
 
@@ -46,8 +46,8 @@ ram.runtime = "50M"
     [resources.sources]
 
     [resources.sources.main]
-    url = "https://github.com/RayLabsHQ/gitea-mirror/archive/refs/tags/v3.96.1.tar.gz"
-    sha256 = "d8a797a0b0762b5bb6b3f02bf857dbbe2cda8a29cdb1065fefa867cacf84c8ad"
+    url = "https://github.com/RayLabsHQ/gitea-mirror/archive/refs/tags/v3.99.2.tar.gz"
+    sha256 = "a11a42fe2c171b9ce4af33773cad909ecda7f84596ae2fe1a3df72c7738e50d3"
 
     autoupdate.strategy = "latest_github_tag"
 
